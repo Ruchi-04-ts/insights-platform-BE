@@ -6,8 +6,7 @@
   "type": "module",
   "scripts": {
     "dev": "nodemon index.js",
-    "start": "node index.js",
-    "build": "echo \"Error: no build step specified\" && exit 1"
+    "start": "node index.js"
   },
   "repository": {
     "type": "git",
